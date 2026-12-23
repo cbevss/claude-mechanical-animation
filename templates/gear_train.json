@@ -1,0 +1,13 @@
+{
+  "module": 0.1,
+  "pressure_angle_deg": 20,
+  "backlash": 0.04,
+  "fps": 24,
+  "input": {"gear": "drive", "rpm": 7.5},
+  "gears": [
+    {"name": "drive", "teeth": 24, "position": [-2.2, 0.0]},
+    {"name": "idler", "teeth": 18, "mesh": "drive", "angle_deg": 0},
+    {"name": "hub", "teeth": 36, "coaxial": "idler", "layer": -1},
+    {"name": "out", "teeth": 18, "mesh": "hub", "angle_deg": -35, "layer": -1}
+  ]
+}

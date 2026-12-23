@@ -1,0 +1,11 @@
+{
+  "base_radius": 0.9,
+  "roller_radius": 0.16,
+  "offset": 0.1,
+  "segments": [
+    {"type": "rise", "deg": 100, "lift": 0.35, "law": "cycloidal"},
+    {"type": "dwell", "deg": 60},
+    {"type": "return", "deg": 120, "law": "poly345"},
+    {"type": "dwell", "deg": 80}
+  ]
+}

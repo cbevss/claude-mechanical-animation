@@ -1,0 +1,6 @@
+{
+  "pressure_angle_deg": 20,
+  "backlash": 0.04,
+  "fps": 24,
+  "planetary": {"module": 0.1, "sun": 24, "planet": 18, "planets": 3, "fixed": "ring", "input": "sun", "rpm": 15}
+}
